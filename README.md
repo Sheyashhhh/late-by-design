@@ -2,11 +2,13 @@
 
 **The UK rates its biggest public projects red, amber or green every year. Does the rating warn anyone about delay?**
 
+![Chart of how often the end date had slipped by 90 days or more a year later, by rating. Green 22%, Amber/Green 14%, Amber 24%, Amber/Red 28%, Red 32%, against 24% for all reports. The 95% intervals are wide and mostly overlap.](chart.png)
+
 Barely. This lines up fourteen annual returns (2013 to 2026, 825 projects) and checks what happened to the end date by the following year.
 
 ## What it found
 
-| Rating this year | Projects | End date slipped 90+ days by next year |
+| Rating this year | Reports | End date slipped 90+ days by next year |
 |---|---:|---:|
 | Green | 68 | 22% (14 to 33) |
 | Amber/Green | 154 | 14% (9 to 20) |
@@ -39,6 +41,7 @@ Reference class: 232 projects tracked for three years or more, first published e
 
     pip install -r requirements.txt
     python fetch.py && python analyse.py
+    python chart.py      # redraws the picture
     python -m pytest tests
 
 ## Limits
